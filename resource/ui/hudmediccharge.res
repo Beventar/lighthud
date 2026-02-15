@@ -88,7 +88,7 @@
 		"ypos"										"-20"
 		"zpos"										"1"
 		"wide"										"120"
-		"tall"										"2"
+		"tall"										"4"
 		"autoResize"								"0"
 		"pinCorner"									"0"
 		"visible"									"1"
