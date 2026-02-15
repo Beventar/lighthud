@@ -52,6 +52,24 @@
 		"pin_corner_to_sibling"						"PIN_CENTER_TOP"
 		"pin_to_sibling_corner"						"PIN_CENTER_TOP"
 	}
+	"ChargeLabelTinyShadow"
+	{
+		"ControlName"								"CExLabel"
+		"fieldName"									"ChargeLabelTinyShadow"
+		"xpos"										"0"
+		"ypos"										"0"
+		"zpos"										"2"
+		"wide"										"150"
+		"tall"										"41"
+		"visible"									"1"
+		"enabled"									"1"
+		"labelText"									"#TF_UberchargeMinHUD"
+		"textAlignment"								"center"
+		"font"										"HudFontSmall"
+		"fgcolor"									"LabelTransparent"
+
+		"pin_to_sibling"							"ChargeLabelTiny"
+	}
 	"IndividualChargesLabel"
 	{
 		"ControlName"								"CExLabel"
