@@ -25,7 +25,7 @@
 		"enabled"									"1"
 		"labelText"									"#TF_UberchargeMinHUD"
 		"textAlignment"								"center"
-		"font"										"HudFontBiggerBoldShadow"
+		"font"										"HudFontGiantBoldShadow"
 		"fgcolor"									"White"
 
 		"pin_to_sibling"							"UberAnchor"
@@ -45,7 +45,7 @@
 		"enabled"									"1"
 		"labelText"									"#TF_IndividualUberchargesMinHUD"
 		"textAlignment"								"center"
-		"font"										"HudFontBiggerBoldShadow"
+		"font"										"HudFontGiantBoldShadow"
 		"fgcolor"									"White"
 
 		"pin_to_sibling"							"UberAnchor"

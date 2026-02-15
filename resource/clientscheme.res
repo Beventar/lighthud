@@ -454,6 +454,10 @@
 		{
 			"1" { "name" "renogaresoft" "tall" "46" "antialias" "1" }
 		}
+		"HudFontGiantBoldShadow"
+		{
+			"1" { "name" "renogaresoft" "tall" "46" "antialias" "1" "dropshadow" "1" }
+		}
 		"HudFontBiggerBold"
 		{
 			"1" { "name" "renogaresoft" "tall" "35" "antialias" "1" }
