@@ -480,7 +480,8 @@
 		}
 		"HudFontMediumSecondary"
 		{
-			"1" { "name" "renogaresoft" "tall" "24" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "24" "yres" "1 1199" "antialias" "1" }
+            "2" { "name" "renogaresoft" "tall" "10" "antialias" "1" }
 		}
 		"HudFontMediumBold"
 		{
