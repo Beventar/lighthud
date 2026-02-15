@@ -27,7 +27,7 @@
 		"textAlignment"								"center"
 		"dulltext"									"0"
 		"brighttext"								"0"
-		"font"										"HudFontMediumSmall"
+		"font"										"QuestStickyText"
 		"fgcolor" 									"White"
 	}
 	"ItemEffectMeterCountShadow"
@@ -47,7 +47,7 @@
 		"textAlignment"								"center"
 		"dulltext"									"0"
 		"brighttext"								"0"
-		"font"										"HudFontMediumSmall"
+		"font"										"QuestStickyText"
 		"FgColor"									"LabelTransparent"
 
 		"pin_to_sibling"							"ItemEffectMeterCount"
