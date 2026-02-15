@@ -5,7 +5,7 @@
 		"fieldName"									"HudItemEffectMeter"
 		"visible"									"1"
 		"enabled"									"1"
-		"xpos"										"c-248"
+		"xpos"										"c-254"
 		"ypos"										"rs0.74"
 		"wide"										"f0"
 		"tall"										"f0"
