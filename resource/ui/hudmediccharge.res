@@ -32,6 +32,26 @@
 		"pin_corner_to_sibling"						"PIN_CENTER_TOP"
 		"pin_to_sibling_corner"						"PIN_CENTER_TOP"
 	}
+	"ChargeLabelTiny"
+	{
+		"ControlName"								"CExLabel"
+		"fieldName"									"ChargeLabelTiny"
+		"xpos"										"-150"
+		"ypos"										"91"
+		"zpos"										"2"
+		"wide"										"150"
+		"tall"										"40"
+		"visible"									"1"
+		"enabled"									"1"
+		"labelText"									"#TF_UberchargeMinHUD"
+		"textAlignment"								"center"
+		"font"										"HudFontSmall"
+		"fgcolor"									"White"
+
+		"pin_to_sibling"							"UberAnchor"
+		"pin_corner_to_sibling"						"PIN_CENTER_TOP"
+		"pin_to_sibling_corner"						"PIN_CENTER_TOP"
+	}
 	"IndividualChargesLabel"
 	{
 		"ControlName"								"CExLabel"
