@@ -32,7 +32,7 @@
 	{
 		"ControlName"								"CExImageButton"
 		"fieldName"									"Scout"
-		"xpos"										"l"
+		"xpos"										"cs-0.5"
 		"ypos"										"cs-0.5-50"
 		"zpos"										"6"
 		"wide"										"85"
