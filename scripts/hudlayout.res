@@ -154,7 +154,7 @@
 	{
 		"fieldName"									"CHudAccountPanel"
 		"xpos"										"0"
-		"ypos"										"0"
+		"ypos"										"-110"
 		"wide"										"f0"
 		"tall"										"f0"
 		"visible"									"1"
