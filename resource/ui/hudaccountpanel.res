@@ -18,7 +18,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
-		"font"										"HudFontSmallishBold"
+		"font"										"HudFontMediumSmallBold"
 		"fgcolor"									"White"
 	}
 	"AccountValueShadow"
@@ -35,7 +35,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
-		"font"										"HudFontSmallishBold"
+		"font"										"HudFontMediumSmallBold"
 		"fgcolor"									"LabelTransparent"
 		"pin_to_sibling"							"AccountValue"
 	}
