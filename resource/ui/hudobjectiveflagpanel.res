@@ -167,7 +167,7 @@
 		"if_mvm"
 		{
 			"xpos"									"cs-0.5"
-			"ypos"									"rs1-14"
+			"ypos"									"rs1-23"
 		}
 	}
 	"RedFlag"
