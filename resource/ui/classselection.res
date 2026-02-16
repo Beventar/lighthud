@@ -20,8 +20,8 @@
 		"zpos"										"0"
 		"wide"										"f0"
 		"tall"										"f0"
-		"visible"									"0"
-		"enabled"									"0"
+		"visible"									"1"
+		"enabled"									"1"
 		"paintbackground"							"1"
 		"bgcolor_override"							"TransparentBlack"
 	}
