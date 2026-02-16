@@ -161,7 +161,7 @@
 		{
 			"ControlName"							"CExLabel"
 			"fieldName"								"RecedeTime"
-			"xpos"									"14"
+			"xpos"									"13"
 			"ypos"									"3"
 			"zpos"									"2"
 			"wide"									"20"
@@ -237,8 +237,8 @@
 		{
 			"ControlName"							"ImagePanel"
 			"fieldName"								"Speed_Backwards"
-			"xpos"									"21"
-			"ypos"									"3"
+			"xpos"									"20"
+			"ypos"									"4"
 			"zpos"									"2"
 			"wide"									"6"
 			"tall"									"6"
