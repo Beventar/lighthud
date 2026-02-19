@@ -26,7 +26,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"#game_respawntime_in_secs"
 		"textAlignment"								"center"
-		"font"										"HudFontSmallestShadow"
+		"font"										"HudFontSmallBold"
 		"fgcolor"									"White"
 	}
 	"Spectator_Extras"

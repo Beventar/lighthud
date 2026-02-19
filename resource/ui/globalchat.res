@@ -16,9 +16,9 @@
 		"border"									"NoBorder"
 		"bgcolor_override"							"Black"
 
-		"log_font_small"							"HudFontSmallest"
-		"log_font_medium"							"HudFontSmallest"
-		"log_font_large"							"HudFontSmallest"
+		"log_font_small"							"HudFontMedium"
+		"log_font_medium"							"HudFontMedium"
+		"log_font_large"							"HudFontMedium"
 
 		"chat_color_default"						"255 255 255 255"
 		"chat_color_player_name"					"255 255 0 255"
@@ -27,7 +27,7 @@
 
 		"collapsed_height"							"0"
 		"expanded_height"							"140"
-		"resize_time"								"0"
+		"resize_time"								"0.3"
 		"invalidate_parent_on_resize"				"0"
 	}
 	"ChatLog"

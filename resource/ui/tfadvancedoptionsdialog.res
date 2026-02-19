@@ -18,7 +18,7 @@
 		"control_w"									"500"
 		"control_h"									"25"
 		"slider_w"									"500"
-		"slider_h"									"30"
+		"slider_h"									"25"
 	}
 	"TitleBG"
 	{
@@ -59,9 +59,9 @@
 		"ControlName"								"CPanelListPanel"
 		"fieldName"									"PanelListPanel"
 		"xpos"										"cs-0.5"
-		"ypos"										"cs-0.5+4"
-		"wide"										"f0"
-		"tall"										"f52"
+		"ypos"										"cs-0.5"
+		"wide"										"f10"
+		"tall"										"f68"
 		"visible"									"1"
 		"enabled"									"1"
 		"painbackground"							"0"

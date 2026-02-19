@@ -8,8 +8,8 @@
 		"text_y"									"0"
 		"delta_item_end_y"							"0"
 		"delta_lifetime"							"1"
-		"delta_item_font"							"DamageFont"
-		"delta_item_font_big"						"DamageFont"
+		"delta_item_font"							"DamageFontNM"
+		"delta_item_font_big"						"DamageFontNM"
 		"alpha"										"255"
 	}
 	"DamageAccountValue"
@@ -26,7 +26,7 @@
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
 		"fgcolor"									"White"
-		"font"										"HudFontSmall"
+		"font"										"HudFontSmallDamageNumbers"
 	}
 	"DamageAccountValueShadow"
 	{
@@ -42,7 +42,7 @@
 		"labelText"									"%metal%"
 		"textAlignment"								"center"
 		"fgcolor"									"LabelTransparent"
-		"font"										"HudFontSmall"
+		"font"										"HudFontSmallDamageNumbers"
 		"pin_to_sibling"							"DamageAccountValue"
 	}
 }

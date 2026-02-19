@@ -5,7 +5,7 @@
 	//===========================================================================================================================================================================
 	"Colors"
 	{
-		"Main"												"80 175 115 255"
+		"Main"												"124 175 171 255"
 		"Low"												"225 75 75 255"
 
 		"Orange"											"80 175 115 255"
@@ -32,13 +32,13 @@
 		"PartyMember5"										"255 118 108 255"
 		"PartyMember6"										"255 133 255 255"
 
-		"White"												"225 220 220 255"
+		"White"												"235 226 202 255"
 		"Red"												"225 75 75 255"
 		"RedSolid"											"225 75 75 255"
 		"Blue"												"115 150 170 255"
 		"OrangeSolid"										"255 160 100 255"
-		"Yellow"											"225 220 220 255"
-		"TransparentYellow"									"225 220 220 255"
+		"Yellow"											"235 226 202 255"
+		"TransparentYellow"									"235 226 202 255"
 		"BrightYellow"										"255 255 0 255"
 		"GreenSolid"										"80 175 115 255"
 
@@ -53,8 +53,8 @@
 		"HUDBlueTeamSolid"									"115 150 170 255"
 		"HUDRedTeamSolid"									"190 60 60 255"
 		"HUDDeathWarning"									"255 0 0 255"
-		"HudWhite"											"225 220 220 255"
-		"HudOffWhite"										"225 220 220 255"
+		"HudWhite"											"235 226 202 255"
+		"HudOffWhite"										"235 226 202 255"
 		"HudBlack"											"21 20 19 255"
 		"ProgressBarBlue"									"91 122 142 255"
 
@@ -68,44 +68,44 @@
 		"HudPanelBackground"								"130 125 125 255"
 		"HudPanelBorder"									"130 125 125 255"
 
-		"HudProgressBarActive"								"225 220 220 255"
-		"HudProgressBarInActive"							"225 220 220 255"
+		"HudProgressBarActive"								"235 226 202 255"
+		"HudProgressBarInActive"							"235 226 202 255"
 		"HudProgressBarActiveLow"							"225 75 75 255"
 		"HudProgressBarInActiveLow"							"225 75 75 255"
 
-		"HudTimerProgressActive"							"225 220 220 255"
+		"HudTimerProgressActive"							"235 226 202 255"
 		"HudTimerProgressInActive"							"32 30 30 255"
 		"HudTimerProgressWarning"							"225 75 75 255"
 
-		"HudTrainingHint"									"225 220 220 255"
+		"HudTrainingHint"									"235 226 202 255"
 
 		"TanDark"											"130 125 125 255"
-		"TanLight"											"225 220 220 255"
+		"TanLight"											"235 226 202 255"
 		"TanDarker"											"32 30 30 255"
 
 		"StoreDarkTan"										"130 125 125 255"
 		"StoreGreen"										"50 112 73 255"
 
 		"LowHealthRed"										"225 75 75 255"
-		"ProgressOffWhite"									"225 220 220 255"
+		"ProgressOffWhite"									"235 226 202 255"
 		"ProgressBackground"								"0 0 0 50"
 		"HealthBgGrey"										"130 125 125 255"
 
-		"ProgressOffWhiteTransparent"						"225 220 220 255"
+		"ProgressOffWhiteTransparent"						"235 226 202 255"
 
 		"LabelDark"											"0 0 0 255"
 		"LabelTransparent"									"0 0 0 130"
 
-		"BuildMenuActive"									"225 220 220 255"
+		"BuildMenuActive"									"235 226 202 255"
 
 		"DisguiseMenuIconRed"								"190 60 60 255"
 		"DisguiseMenuIconBlue"								"115 150 170 255"
 
 		"HTMLBackground"									"45 44 43 255"
 
-		"ItemAttribLevel"									"225 220 220 255"
-		"ItemAttribNeutral"									"225 220 220 255"
-		"ItemAttribPositive"								"225 220 220 255"
+		"ItemAttribLevel"									"235 226 202 255"
+		"ItemAttribNeutral"									"235 226 202 255"
+		"ItemAttribPositive"								"235 226 202 255"
 		"ItemAttribNegative"								"225 75 75 255"
 
 		"ItemSetName"										"225 255 15 255"
@@ -114,7 +114,7 @@
 		"ItemIsotope"										"225 255 15 255"
 		"ItemBundleItem"									"149 175 12 255"
 		"ItemLimitedUse"									"0 160 0 255"
-		"ItemFlags"											"225 220 220 255"
+		"ItemFlags"											"235 226 202 255"
 		"ItemLimitedQuantity"								"225 209 0 255"
 
 		"QualityColorNormal"								"178 178 178 255"
@@ -174,9 +174,9 @@
 		"LighterDarkBrown"									"72 71 70 255"
 		"DarkBrown"											"46 43 42 255"
 
-		"UpgradeDefaultFg"									"225 220 220 255"
+		"UpgradeDefaultFg"									"235 226 202 255"
 		"UpgradeDefaultBg"									"32 30 30 255"
-		"UpgradeArmedFg"									"225 220 220 255"
+		"UpgradeArmedFg"									"235 226 202 255"
 		"UpgradeArmedBg"									"80 175 115 255"
 		"UpgradeDepressedFg"								"32 30 30 255"
 		"UpgradeDepressedBg"								"80 175 115 255"
@@ -337,7 +337,7 @@
 
 		"Slider.NobColor"									"White"
 		"Slider.TextColor"									"White"
-		"Slider.TrackColor"									"Black"
+		"Slider.TrackColor"									"TanDaker"
 		"Slider.DisabledTextColor1"							"TanDark"
 		"Slider.DisabledTextColor2"							"TanDarker"
 
@@ -420,152 +420,139 @@
 	{
 		"DamageFont"
 		{
-			"1" { "name" "Heebo Bold" "tall" "20" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "20" "antialias" "1" "dropshadow" "1" }
+		}
+		"DamageFontNM"
+		{
+			"1" { "name" "RenogareNM" "tall" "20" "antialias" "1" "dropshadow" "1" }
 		}
 		"Default"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "yres" "480 599" "antialias" "1" }
-			"2" { "name" "Heebo Bold" "tall" "15" "yres" "600 767" "antialias" "1" }
-			"3" { "name" "Heebo Bold" "tall" "16" "yres" "768 1023" "antialias" "1" }
-			"4" { "name" "Heebo Bold" "tall" "22" "yres" "1024 1199" "antialias" "1" }
-			"5" { "name" "Heebo Bold" "tall" "9" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "11" "antialias" "1" }
 		}
 		"DefaultSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "yres" "480 599" "antialias" "1" }
-			"2" { "name" "Heebo Bold" "tall" "15" "yres" "600 767" "antialias" "1" }
-			"3" { "name" "Heebo Bold" "tall" "16" "yres" "768 1023" "antialias" "1" }
-			"4" { "name" "Heebo Bold" "tall" "22" "yres" "1024 1199" "antialias" "1" }
-			"5" { "name" "Heebo Bold" "tall" "9" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "12" "antialias" "1" }
 		}
 		"DefaultVerySmall"
 		{
-			"1" { "name" "Verdana" "tall" "12" "yres" "480 599" "antialias" "1" }
-			"2" { "name" "Verdana" "tall" "12" "yres" "600 767" "antialias" "1" }
-			"3" { "name" "Verdana" "tall" "12" "yres" "768 1023" "antialias" "1" }
-			"4" { "name" "Verdana" "tall" "14" "yres" "1024 1199" "antialias" "1" }
-			"5" { "name" "Verdana" "tall" "9" "antialias" "1" }
+			"1" { "name" "Verdana" "tall" "7" "antialias" "1" "range" "0x0000 0x017F" }
 		}
 		"CenterPrintText"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" "additive" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" "additive" "1" }
 		}
 		"HudHintText"
 		{
-			"1" { "name" "Heebo Bold" "tall" "15" "yres" "480 599" "antialias" "1" }
-			"2" { "name" "Heebo Bold" "tall" "16" "yres" "600 767" "antialias" "1" }
-			"3" { "name" "Heebo Bold" "tall" "17" "yres" "768 1023" "antialias" "1" }
-			"4" { "name" "Heebo Bold" "tall" "23" "yres" "1024 1199" "antialias" "1" }
-			"5" { "name" "Heebo Bold" "tall" "12" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "11" "antialias" "1" }
 		}
 		"HudFontGiant"
 		{
-			"1" { "name" "Heebo Bold" "tall" "24" "yres" "480 599" "antialias" "1" }
-			"2" { "name" "Heebo Bold" "tall" "32" "yres" "600 767" "antialias" "1" }
-			"3" { "name" "Heebo Bold" "tall" "44" "yres" "768 1023" "antialias" "1" }
-			"4" { "name" "Heebo Bold" "tall" "48" "yres" "1024 1199" "antialias" "1" }
-			"5" { "name" "Heebo Bold" "tall" "24" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "24" "antialias" "1" }
 		}
 		"HudFontGiantBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "46" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "46" "antialias" "1" }
 		}
 		"HudFontBiggerBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "35" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "35" "antialias" "1" }
 		}
 		"HudFontBiggerBoldShadow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "35" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "35" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontBig"
 		{
-			"1" { "name" "Heebo Bold" "tall" "36" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "36" "antialias" "1" }
 		}
 		"HudFontMediumBig"
 		{
-			"1" { "name" "Heebo Bold" "tall" "30" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "30" "antialias" "1" }
 		}
 		"HudFontMediumBigBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "30" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "30" "antialias" "1" }
 		}
 		"HudFontMedium"
 		{
-			"1" { "name" "Heebo Bold" "tall" "24" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumSecondary"
 		{
-			"1" { "name" "Heebo Bold" "tall" "24" "yres" "1 1199" "antialias" "1" }
-			"2" { "name" "Heebo Bold" "tall" "10" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "24" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "24" "antialias" "1" }
 		}
 		"HudFontMediumSmallBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" }
 		}
 		"HudFontMediumSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" }
 		}
 		"HudFontMediumSmallSecondary"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" }
 		}
 		"HudFontMediumSmallShadow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontSmallishBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "16" "antialias" "1" }
 		}
 		"HudFontSmallishBoldShadow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "16" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "14" "antialias" "1" }
+		}
+		"HudFontSmallDamageNumbers"
+		{
+			"1" { "name" "RenogareNM" "tall" "14" "antialias" "1" }
 		}
 		"HudFontSmallBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "14" "antialias" "1" }
 		}
 		"HudFontSmallest"
 		{
-			"1" { "name" "Heebo Bold" "tall" "11" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "11" "antialias" "1" }
 		}
 		"HudFontSmallestShadow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "11" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "11" "antialias" "1" "dropshadow" "1" }
 		}
 		"HudFontSmallestBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "12" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "12" "antialias" "1" }
 		}
 		"StorePromotionsTitle"
 		{
-			"1" { "name" "Heebo Bold" "tall" "10" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "10" "antialias" "1" }
 		}
 		"FontCartPrice"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "16" "antialias" "1" }
 		}
 		"FontStorePrice"
 		{
-			"1" { "name" "Heebo Bold" "tall" "9" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "9" "antialias" "1" }
 		}
 		"FontStoreOriginalPrice"
 		{
-			"1" { "name" "Heebo Bold" "tall" "9" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "9" "antialias" "1" }
 		}
 		"FontStorePriceSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "6" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "6" "antialias" "1" }
 		}
 		"TFTypeDeath"
 		{
@@ -585,7 +572,7 @@
 		}
 		"MenuMainTitle"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" "dropshadow" "1" }
 		}
 		"ScoreboardSmallest"
 		{
@@ -593,19 +580,19 @@
 		}
 		"ScoreboardVerySmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "8" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "8" "antialias" "1" }
 		}
 		"ScoreboardSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "10" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "10" "antialias" "1" }
 		}
 		"ScoreboardMediumSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "range" "0x0000 0x007F" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "14" "range" "0x0000 0x007F" "antialias" "1" }
 		}
 		"ScoreboardMedium"
 		{
-			"1" { "name" "Heebo Bold" "tall" "20" "range" "0x0000 0x007F" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "20" "range" "0x0000 0x007F" "antialias" "1" }
 		}
 		"TargetID"
 		{
@@ -613,23 +600,23 @@
 		}
 		"ChatFont"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "dropshadow" "1" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "16" "dropshadow" "1" "antialias" "1" }
 		}
 		"TFFontSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "8" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "8" "antialias" "1" }
 		}
 		"TFFontMedium"
 		{
-			"1" { "name" "Heebo Bold" "tall" "9" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "9" "antialias" "1" }
 		}
 		"ImportToolSmallestBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "10" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "10" "antialias" "1" }
 		}
 		"ImportToolSmallest"
 		{
-			"1" { "name" "Heebo Bold" "tall" "10" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "10" "antialias" "1" }
 		}
 		"SpectatorVerySmall"
 		{
@@ -637,159 +624,159 @@
 		}
 		"ItemFontNameSmallest"
 		{
-			"1" { "name" "Heebo Bold" "tall" "8" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "8" "antialias" "1" }
 		}
 		"ItemFontNameSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "9" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "9" "antialias" "1" }
 		}
 		"ItemFontNameLarge"
 		{
-			"1" { "name" "Heebo Bold" "tall" "12" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "12" "antialias" "1" }
 		}
 		"ItemFontNameLarger"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" }
 		}
 		"ItemFontAttribSmallest"
 		{
-			"1" { "name" "Heebo Bold" "tall" "7" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "7" "antialias" "1" }
 		}
 		"ItemFontAttribSmallv2"
 		{
-			"1" { "name" "Heebo Bold" "tall" "8" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "8" "antialias" "1" }
 		}
 		"ItemFontAttribSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "8" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "8" "antialias" "1" }
 		}
 		"ItemFontAttribLarge"
 		{
-			"1" { "name" "Heebo Bold" "tall" "11" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "11" "antialias" "1" }
 		}
 		"ItemFontAttribLarger"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "14" "antialias" "1" }
 		}
 		"AchievementTracker_Name"
 		{
-			"1" { "name" "Heebo Bold" "tall" "9" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "9" "antialias" "1" }
 		}
 		"QuestObjectiveTracker_Desc"
 		{
-			"1" { "name" "Heebo Bold" "tall" "7" "additive" "1" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "7" "additive" "1" "antialias" "1" }
 		}
 		"QuestObjectiveTracker_DescGlow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "7" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "7" "antialias" "1" }
 		}
 		"QuestObjectiveTracker_DescBlur"
 		{
-			"1" { "name" "Heebo Bold" "tall" "7" "blur" "3" "additive" "1" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "7" "blur" "3" "additive" "1" "antialias" "1" }
 		}
 		"ItemTrackerScore_InGame"
 		{
-			"1" { "name" "Heebo Bold" "tall" "7" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "7" "antialias" "1" }
 		}
 		"QuestFlavorText"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" }
 		}
 		"QuestObjectiveText"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" }
 		}
 		"QuestLargeText"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "16" "antialias" "1" }
 		}
 		"QuestStickyText"
 		{
-			"1" { "name" "Heebo Bold" "tall" "20" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "20" "antialias" "1" }
 		}
 		"QuestInstructionText_Merasmus"
 		{
-			"1" { "name" "Heebo Bold" "tall" "22" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "22" "antialias" "1" }
 		}
 		"QuestFlavorText_Merasmus"
 		{
-			"1" { "name" "Heebo Bold" "tall" "22" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "22" "antialias" "1" }
 		}
 		"QuestObjectiveText_Merasmus"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "antialias" "1" }
 		}
 		"QuestMediumText_Merasmus"
 		{
-			"1" { "name" "Heebo Bold" "tall" "13" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "13" "antialias" "1" }
 		}
 		"QuestLargeText_Merasmus"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "16" "antialias" "1" }
 		}
 		"AdFont_ItemName"
 		{
-			"1" { "name" "Heebo Bold" "tall" "12" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "10" "antialias" "1" }
 		}
 		"AdFont_AdText"
 		{
-			"1" { "name" "Heebo Bold" "tall" "8" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "8" "antialias" "1" }
 		}
 		"AdFont_PurchaseButton"
 		{
-			"1" { "name" "Heebo Bold" "tall" "8" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "8" "antialias" "1" }
 		}
 		"TradeUp_Text"
 		{
-			"1" { "name" "Heebo Bold" "tall" "8" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "8" "antialias" "1" }
 		}
 		"TradeUp_Quote"
 		{
-			"1" { "name" "Heebo Bold" "tall" "9" "antialias" "1" "italic" "1" }
+			"1" { "name" "renogaresoft" "tall" "9" "antialias" "1" "italic" "1" }
 		}
 		"EconFontSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "14" "antialias" "1" }
 		}
 		"EconFontMedium"
 		{
-			"1" { "name" "Heebo Bold" "tall" "24" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "24" "antialias" "1" }
 		}
 		"MMenuPlayListDesc"
 		{
-			"1" { "name" "Heebo Bold" "tall" "9" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "9" "antialias" "1" }
 		}
 		"XPSource"
 		{
-			"1" { "name" "Heebo Bold" "tall" "11" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "11" "antialias" "1" }
 		}
 		"XPSource_Glow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "11" "blur" "3" "additive" "1" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "11" "blur" "3" "additive" "1" "antialias" "1" }
 		}
 		"MapVotesPercentage"
 		{
-			"1" { "name" "Heebo Bold" "tall" "12" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "12" "antialias" "1" "dropshadow" "1" }
 		}
 		"QuestMap_Small_Blur"
 		{
-			"1" { "name" "Heebo Bold" "tall" "7" "blur" "3" "additive" "1" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "7" "blur" "3" "additive" "1" "antialias" "1" }
 		}
 		"QuestMap_Small"
 		{
-			"1" { "name" "Heebo Bold" "tall" "7" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "7" "antialias" "1" }
 		}
 		"QuestMap_Medium"
 		{
-			"1" { "name" "Heebo Bold" "tall" "10" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "10" "antialias" "1" }
 		}
 		"QuestMap_Large"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "14" "antialias" "1" }
 		}
 		"QuestMap_Huge"
 		{
-			"1" { "name" "Heebo Bold" "tall" "30" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "30" "antialias" "1" }
 		}
 	}
 	//===========================================================================================================================================================================
@@ -1743,7 +1730,7 @@
 		"1"
 		{
 			"font" "resource/fonts/heebo.ttf"
-			"name" "Heebo Bold"
+			"name" "renogaresoft"
 		}
 		"2"
 		{
@@ -1783,6 +1770,15 @@
 			"thai"			{ "range" "0x000 0xFFFF" }
 			"turkish"		{ "range" "0x000 0xFFFF" }
 			"ukrainian"		{ "range" "0x000 0xFFFF" }
-		}
+	}
+	"3" // optive fonts, NOTE: you can't have UPPERCASE letters in the filenames of your custom font files
+	{
+		"font" "resource/fonts/renogarenm.ttf"
+		"name" "RenogareNM"
+	}
+	"4"
+	{
+		"font" "resource/fonts/renogaresoft.ttf"
+		"name" "renogaresoft"
 	}
 }

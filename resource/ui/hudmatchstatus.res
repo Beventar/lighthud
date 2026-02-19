@@ -13,7 +13,7 @@
 		"ControlName"								"EditablePanel"
 		"fieldName"									"ObjectiveStatusTimePanel"
 		"xpos"										"cs-0.5"
-		"ypos"										"0"
+		"ypos"										"c200"
 		"zpos"										"1"
 		"wide"										"40"
 		"tall"										"30"

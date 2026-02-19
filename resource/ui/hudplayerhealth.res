@@ -41,7 +41,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"%Health%"
 		"textAlignment"								"center"
-		"font"										"HudFontBiggerBold"
+		"font"										"HudFontGiantBold"
 		"fgcolor"									"White"
 
 		"pin_to_sibling"							"HealthAnchor"
@@ -62,7 +62,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"%Health%"
 		"textAlignment"								"center"
-		"font"										"HudFontBiggerBold"
+		"font"										"HudFontGiantBold"
 		"fgcolor"									"LabelTransparent"
 
 		"pin_to_sibling"							"PlayerStatusHealthValue"

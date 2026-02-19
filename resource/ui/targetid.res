@@ -14,7 +14,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"%targetname%"
 		"textAlignment"								"west"
-		"font"										"FontStorePrice"
+		"font"										"HudFontSmall"
 		"disabledfgcolor2_override"					"White"
 	}
 	"TargetNameLabelShadow"
@@ -31,7 +31,7 @@
 		"proportionaltoparent"						"1"
 		"labelText"									"%targetname%"
 		"textAlignment"								"west"
-		"font"										"FontStorePrice"
+		"font"										"HudFontSmall"
 		"fgcolor"									"LabelTransparent"
 		"pin_to_sibling"							"TargetNameLabel"
 	}

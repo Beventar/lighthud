@@ -2,6 +2,7 @@
 
 "Scheme"
 {
+
 	"Colors"
 	{
 		"White"												"225 220 220 255"
@@ -127,94 +128,98 @@
 	}
 	"Fonts"
 	{
-		"DefaultFixedOutline"
+		"DefaultFixedOutline" // this is used for net_graph font
 		{
-			"1" { "name" "Lucida Console" "tall" "10" "outline" "1" "dropshadow" "0" "antialias" "0" }
+			"1" { "name" "renogaresoft" "tall" "11" "tall_lodef" "11" "tall_hidef" "11" "outline" "0" "dropshadow" "1" "antialias" "1" "yres" "600 767"}
+			"2" { "name" "renogaresoft" "tall" "16" "tall_lodef" "16" "tall_hidef" "16" "outline" "0" "dropshadow" "1" "antialias" "1" "yres" "600 767"}
+			"3" { "name" "renogaresoft" "tall" "20" "tall_lodef" "20" "tall_hidef" "20" "outline" "0" "dropshadow" "1" "antialias" "1" "yres" "768 1023"}
+			"4" { "name" "renogaresoft" "tall" "24" "tall_lodef" "24" "tall_hidef" "24" "outline" "0" "dropshadow" "1" "antialias" "1" "yres" "1024 1199"}
+			"5" { "name" "renogaresoft" "tall" "38" "tall_lodef" "38" "tall_hidef" "38" "outline" "0" "dropshadow" "1" "antialias" "1" "yres" "1200 6000"}
 		}
 		"Default"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "16" "weight" "0" "antialias" "1" }
 		}
 		"DefaultBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "15" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "15" "weight" "0" "antialias" "1" }
 		}
 		"DefaultUnderline"
 		{
-			"1" { "name" "Heebo Bold" "tall" "15" "weight" "0" "antialias" "1" "underline" "1" }
+			"1" { "name" "renogaresoft" "tall" "15" "weight" "0" "antialias" "1" "underline" "1" }
 		}
 		"DefaultSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "13" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "13" "weight" "0" "antialias" "1" }
 		}
 		"DefaultSmallDropShadow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "13" "weight" "0" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "13" "weight" "0" "antialias" "1" "dropshadow" "1" }
 		}
 		"DefaultVerySmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "12" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "12" "weight" "0" "antialias" "1" }
 		}
 		"DefaultLarge"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "18" "weight" "0" "antialias" "1" }
 		}
 		"UiBold"
 		{
-			"1" { "name" "Heebo Bold" "tall" "13" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "13" "weight" "0" "antialias" "1" }
 		}
 		"ConsoleText"
 		{
-			"1" { "name" "Heebo Bold" "tall" "15" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "15" "weight" "0" "antialias" "1" }
 		}
 		"DefaultFixed"
 		{
-			"1" { "name" "Heebo Bold" "tall" "11" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "11" "weight" "0" "antialias" "1" }
 		}
 		"DefaultFixedDropShadow"
 		{
-			"1" { "name" "Heebo Bold" "tall" "12" "weight" "0" "antialias" "1" "dropshadow" "1" }
+			"1" { "name" "renogaresoft" "tall" "12" "weight" "0" "antialias" "1" "dropshadow" "1" }
 		}
 		"AchievementTitleFont"
 		{
-			"1" { "name" "Heebo Bold" "tall" "20" "weight" "0" "antialias" "1"}
+			"1" { "name" "renogaresoft" "tall" "20" "weight" "0" "antialias" "1"}
 		}
 		"AchievementTitleFontSmaller"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "weight" "0" "antialias" "1"}
+			"1" { "name" "renogaresoft" "tall" "18" "weight" "0" "antialias" "1"}
 		}
 		"AchievementDescriptionFont"
 		{
-			"1" { "name" "Heebo Bold" "tall" "15" "weight" "0" "antialias" "1" "outline" "0"}
-			"2" { "name" "Heebo Bold" "tall" "20" "weight" "0" "antialias" "1" "outline" "0"}
+			"1" { "name" "renogaresoft" "tall" "15" "weight" "0" "antialias" "1" "outline" "0"}
+			"2" { "name" "renogaresoft" "tall" "20" "weight" "0" "antialias" "1" "outline" "0"}
 		}
 		"AchievementItemTitle"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "weight" "0" "antialias" "1"}
+			"1" { "name" "renogaresoft" "tall" "16" "weight" "0" "antialias" "1"}
 		}
 		"AchievementItemDate"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "weight" "0" "antialias" "1"}
+			"1" { "name" "renogaresoft" "tall" "16" "weight" "0" "antialias" "1"}
 		}
 		"AchievementItemTitleLarge"
 		{
-			"1" { "name" "Heebo Bold" "tall" "18" "weight" "0" "antialias" "1"}
+			"1" { "name" "renogaresoft" "tall" "18" "weight" "0" "antialias" "1"}
 		}
 		"AchievementItemDescription"
 		{
-			"1" { "name" "Heebo Bold" "tall" "14" "weight" "0" "antialias" "1"}
+			"1" { "name" "renogaresoft" "tall" "14" "weight" "0" "antialias" "1"}
 		}
 		"ServerBrowserTitle"
 		{
-			"1" { "name" "Heebo Bold" "tall" "32" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "32" "weight" "0" "antialias" "1" }
 		}
 		"ServerBrowserSmall"
 		{
-			"1" { "name" "Heebo Bold" "tall" "16" "weight" "0" "antialias" "1" }
-			"2" { "name" "Heebo Bold" "tall" "16" "weight" "0" "antialias" "1" }
-			"3" { "name" "Heebo Bold" "tall" "16" "weight" "0" "antialias" "1" }
-			"4" { "name" "Heebo Bold" "tall" "19" "weight" "0" "antialias" "1" }
-			"5" { "name" "Heebo Bold" "tall" "19" "weight" "0" "antialias" "1" }
+			"1" { "name" "renogaresoft" "tall" "16" "weight" "0" "antialias" "1" }
+			"2" { "name" "renogaresoft" "tall" "16" "weight" "0" "antialias" "1" }
+			"3" { "name" "renogaresoft" "tall" "16" "weight" "0" "antialias" "1" }
+			"4" { "name" "renogaresoft" "tall" "19" "weight" "0" "antialias" "1" }
+			"5" { "name" "renogaresoft" "tall" "19" "weight" "0" "antialias" "1" }
 		}
 	}
 	"Borders"
@@ -234,5 +239,11 @@
 			"font" "resource/fonts/heebo.ttf"
 			"name" "Heebo Bold"
 		}
+		"6"
+        {
+            "font" "resource/fonts/renogaresoft.ttf"
+            "name" "renogaresoft"
+        }
 	}
+
 }

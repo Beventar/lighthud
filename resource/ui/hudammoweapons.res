@@ -25,7 +25,7 @@
 		"enabled"									"1"
 		"textAlignment"								"east"
 		"labelText"									"%Ammo%"
-		"font"										"HudFontBiggerBold"
+		"font"										"HudFontGiantBold"
 		"fgcolor"									"White"
 
 		"pin_to_sibling"							"AmmoAnchor"
@@ -45,7 +45,7 @@
 		"enabled"									"1"
 		"textAlignment"								"east"
 		"labelText"									"%Ammo%"
-		"font"										"HudFontBiggerBold"
+		"font"										"HudFontGiantBold"
 		"fgcolor"									"LabelTransparent"
 
 		"pin_to_sibling"							"AmmoInClip"
@@ -63,7 +63,7 @@
 		"enabled"									"1"
 		"textAlignment"								"west"
 		"labelText"									"%AmmoInReserve%"
-		"font"										"HudFontMediumSmallBold"
+		"font"										"HudFontMediumBold"
 		"fgcolor"									"White"
 
 		"pin_to_sibling"							"AmmoAnchor"
@@ -83,7 +83,7 @@
 		"enabled"									"1"
 		"textAlignment"								"west"
 		"labelText"									"%AmmoInReserve%"
-		"font"										"HudFontMediumSmallBold"
+		"font"										"HudFontMediumBold"
 		"fgcolor"									"LabelTransparent"
 
 		"pin_to_sibling"							"AmmoInReserve"
@@ -101,7 +101,7 @@
 		"enabled"									"1"
 		"textAlignment"								"center"
 		"labelText"									"%Ammo%"
-		"font"										"HudFontBiggerBold"
+		"font"										"HudFontGiantBold"
 		"fgcolor"									"White"
 
 		"pin_to_sibling"							"AmmoAnchor"
@@ -121,7 +121,7 @@
 		"enabled"									"1"
 		"textAlignment"								"center"
 		"labelText"									"%Ammo%"
-		"font"										"HudFontBiggerBold"
+		"font"										"HudFontGiantBold"
 		"fgcolor"									"LabelTransparent"
 
 		"pin_to_sibling"							"AmmoNoClip"

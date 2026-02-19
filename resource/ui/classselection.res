@@ -20,8 +20,8 @@
 		"zpos"										"0"
 		"wide"										"f0"
 		"tall"										"f0"
-		"visible"									"1"
-		"enabled"									"1"
+		"visible"									"0"
+		"enabled"									"0"
 		"paintbackground"							"1"
 		"bgcolor_override"							"TransparentBlack"
 	}
@@ -32,7 +32,7 @@
 	{
 		"ControlName"								"CExImageButton"
 		"fieldName"									"Scout"
-		"xpos"										"cs-0.5"
+		"xpos"										"l"
 		"ypos"										"cs-0.5-50"
 		"zpos"										"6"
 		"wide"										"85"
